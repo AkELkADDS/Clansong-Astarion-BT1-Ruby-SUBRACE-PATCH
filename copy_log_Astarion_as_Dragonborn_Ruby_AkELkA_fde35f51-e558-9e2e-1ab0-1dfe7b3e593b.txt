@@ -1,0 +1,281 @@
+====================================================== 
+   BG3 MOD BACKUP DETAILED LOG - Astarion_as_Dragonborn_Ruby_AkELkA_fde35f51-e558-9e2e-1ab0-1dfe7b3e593b 
+   Sat 01/17/2026 15:27:32.65 
+====================================================== 
+ 
+BG3 Path: E:\El\Games\Steam\steamapps\common\Baldurs Gate 3\Data 
+Backup folder: C:\GIT_BG3\MOD_REPOS\Astarion_as_Dragonborn_Ruby_AkELkA_fde35f51-e558-9e2e-1ab0-1dfe7b3e593b 
+ 
+[FILE COPYING REPORT] 
+====================================================== 
+SECTION 1: FILES FOUND 
+------------------------------------------------------------------------ 
+ 
+[LOG] Found mod folder: E:\El\Games\Steam\steamapps\common\Baldurs Gate 3\Data\Projects\Astarion_as_Dragonborn_Ruby_AkELkA_fde35f51-e558-9e2e-1ab0-1dfe7b3e593b 
+ 
+Files found: 
+  E:\El\Games\Steam\steamapps\common\Baldurs Gate 3\Data\Projects\Astarion_as_Dragonborn_Ruby_AkELkA_fde35f51-e558-9e2e-1ab0-1dfe7b3e593b\meta.lsx 
+  E:\El\Games\Steam\steamapps\common\Baldurs Gate 3\Data\Projects\Astarion_as_Dragonborn_Ruby_AkELkA_fde35f51-e558-9e2e-1ab0-1dfe7b3e593b\thumbnail.png 
+Total files in E:\El\Games\Steam\steamapps\common\Baldurs Gate 3\Data\Projects\Astarion_as_Dragonborn_Ruby_AkELkA_fde35f51-e558-9e2e-1ab0-1dfe7b3e593b: 2 
+ 
+[LOG] Found mod folder: E:\El\Games\Steam\steamapps\common\Baldurs Gate 3\Data\"Editor\Mods"\Astarion_as_Dragonborn_Ruby_AkELkA_fde35f51-e558-9e2e-1ab0-1dfe7b3e593b 
+ 
+Files found: 
+  E:\El\Games\Steam\steamapps\common\Baldurs Gate 3\Data\Editor\Mods\Astarion_as_Dragonborn_Ruby_AkELkA_fde35f51-e558-9e2e-1ab0-1dfe7b3e593b\Origins\Origins.tbl 
+  E:\El\Games\Steam\steamapps\common\Baldurs Gate 3\Data\Editor\Mods\Astarion_as_Dragonborn_Ruby_AkELkA_fde35f51-e558-9e2e-1ab0-1dfe7b3e593b\Races\Races.tbl 
+Total files in E:\El\Games\Steam\steamapps\common\Baldurs Gate 3\Data\"Editor\Mods"\Astarion_as_Dragonborn_Ruby_AkELkA_fde35f51-e558-9e2e-1ab0-1dfe7b3e593b: 2 
+ 
+[LOG] Found mod folder: E:\El\Games\Steam\steamapps\common\Baldurs Gate 3\Data\Mods\Astarion_as_Dragonborn_Ruby_AkELkA_fde35f51-e558-9e2e-1ab0-1dfe7b3e593b 
+ 
+Files found: 
+  E:\El\Games\Steam\steamapps\common\Baldurs Gate 3\Data\Mods\Astarion_as_Dragonborn_Ruby_AkELkA_fde35f51-e558-9e2e-1ab0-1dfe7b3e593b\meta.lsx 
+  E:\El\Games\Steam\steamapps\common\Baldurs Gate 3\Data\Mods\Astarion_as_Dragonborn_Ruby_AkELkA_fde35f51-e558-9e2e-1ab0-1dfe7b3e593b\mod_publish_logo.png 
+  E:\El\Games\Steam\steamapps\common\Baldurs Gate 3\Data\Mods\Astarion_as_Dragonborn_Ruby_AkELkA_fde35f51-e558-9e2e-1ab0-1dfe7b3e593b\GUI\metadata.lsf 
+  E:\El\Games\Steam\steamapps\common\Baldurs Gate 3\Data\Mods\Astarion_as_Dragonborn_Ruby_AkELkA_fde35f51-e558-9e2e-1ab0-1dfe7b3e593b\Localization\English\english.xml 
+Total files in E:\El\Games\Steam\steamapps\common\Baldurs Gate 3\Data\Mods\Astarion_as_Dragonborn_Ruby_AkELkA_fde35f51-e558-9e2e-1ab0-1dfe7b3e593b: 4 
+ 
+[LOG] Found mod folder: E:\El\Games\Steam\steamapps\common\Baldurs Gate 3\Data\Public\Astarion_as_Dragonborn_Ruby_AkELkA_fde35f51-e558-9e2e-1ab0-1dfe7b3e593b 
+ 
+Files found: 
+  E:\El\Games\Steam\steamapps\common\Baldurs Gate 3\Data\Public\Astarion_as_Dragonborn_Ruby_AkELkA_fde35f51-e558-9e2e-1ab0-1dfe7b3e593b\Origins\Origins.lsx 
+  E:\El\Games\Steam\steamapps\common\Baldurs Gate 3\Data\Public\Astarion_as_Dragonborn_Ruby_AkELkA_fde35f51-e558-9e2e-1ab0-1dfe7b3e593b\Races\Races.lsx 
+  E:\El\Games\Steam\steamapps\common\Baldurs Gate 3\Data\Public\Astarion_as_Dragonborn_Ruby_AkELkA_fde35f51-e558-9e2e-1ab0-1dfe7b3e593b\RootTemplates\734c63a9-90ca-4312-b476-9a7ee896f20b.lsf 
+Total files in E:\El\Games\Steam\steamapps\common\Baldurs Gate 3\Data\Public\Astarion_as_Dragonborn_Ruby_AkELkA_fde35f51-e558-9e2e-1ab0-1dfe7b3e593b: 3 
+ 
+[LOG] Total files found across all folders: 11 
+ 
+SECTION 2: COPY OPERATIONS 
+------------------------------------------------------------------------ 
+ 
+[DEBUG] Creating directory: C:\GIT_BG3\MOD_REPOS\Astarion_as_Dragonborn_Ruby_AkELkA_fde35f51-e558-9e2e-1ab0-1dfe7b3e593b\Projects\Astarion_as_Dragonborn_Ruby_AkELkA_fde35f51-e558-9e2e-1ab0-1dfe7b3e593b\.. 
+[LOG] Starting copy of E:\El\Games\Steam\steamapps\common\Baldurs Gate 3\Data\Projects\Astarion_as_Dragonborn_Ruby_AkELkA_fde35f51-e558-9e2e-1ab0-1dfe7b3e593b to Projects\Astarion_as_Dragonborn_Ruby_AkELkA_fde35f51-e558-9e2e-1ab0-1dfe7b3e593b 
+[DEBUG] Using source: E:\El\Games\Steam\steamapps\common\Baldurs Gate 3\Data\Projects\Astarion_as_Dragonborn_Ruby_AkELkA_fde35f51-e558-9e2e-1ab0-1dfe7b3e593b 
+[DEBUG] Using destination: Projects\Astarion_as_Dragonborn_Ruby_AkELkA_fde35f51-e558-9e2e-1ab0-1dfe7b3e593b 
+[LOG] Robocopy completed with code: 0 
+[DEBUG] Extracting stats from temp log 
+
+-------------------------------------------------------------------------------
+   ROBOCOPY     ::     Robust File Copy for Windows                              
+-------------------------------------------------------------------------------
+
+  Started : Saturday, January 17, 2026 3:27:35 PM
+   Source : E:\El\Games\Steam\steamapps\common\Baldurs Gate 3\Data\Projects\Astarion_as_Dragonborn_Ruby_AkELkA_fde35f51-e558-9e2e-1ab0-1dfe7b3e593b\
+     Dest : C:\GIT_BG3\MOD_REPOS\Astarion_as_Dragonborn_Ruby_AkELkA_fde35f51-e558-9e2e-1ab0-1dfe7b3e593b\Projects\Astarion_as_Dragonborn_Ruby_AkELkA_fde35f51-e558-9e2e-1ab0-1dfe7b3e593b\
+
+    Files : *.*
+	    
+  Options : *.* /V /S /E /DCOPY:D /COPY:DT /MT:4 /R:3 /W:1 
+
+------------------------------------------------------------------------------
+
+	    New File  		     713	E:\El\Games\Steam\steamapps\common\Baldurs Gate 3\Data\Projects\Astarion_as_Dragonborn_Ruby_AkELkA_fde35f51-e558-9e2e-1ab0-1dfe7b3e593b\meta.lsx100%  
+	    New File  		   2.0 m	E:\El\Games\Steam\steamapps\common\Baldurs Gate 3\Data\Projects\Astarion_as_Dragonborn_Ruby_AkELkA_fde35f51-e558-9e2e-1ab0-1dfe7b3e593b\thumbnail.png 47%  100%  
+
+------------------------------------------------------------------------------
+
+               Total    Copied   Skipped  Mismatch    FAILED    Extras
+    Dirs :         1         1         1         0         0         0
+   Files :         2         2         0         0         0         0
+   Bytes :    2.09 m    2.09 m         0         0         0         0
+   Times :   0:00:00   0:00:00                       0:00:00   0:00:00
+
+
+   Speed :           2198200000 Bytes/sec.
+   Speed :           125782.012 MegaBytes/min.
+   Ended : Saturday, January 17, 2026 3:27:35 PM
+
+ 
+[DEBUG] Counting source files 
+[DEBUG] Total files counted: 2 
+[DEBUG] Successfully copied files: 2 
+[LOG] Copy statistics for E:\El\Games\Steam\steamapps\common\Baldurs Gate 3\Data\Projects\Astarion_as_Dragonborn_Ruby_AkELkA_fde35f51-e558-9e2e-1ab0-1dfe7b3e593b: 
+      Total files: 2 
+      Copied successfully: 2 
+      Skipped: 0 
+      Mismatched: 0 
+      Failed: 0 
+ 
+[LOG] Checking for any failed files: 
+ 
+[DEBUG] Creating directory: C:\GIT_BG3\MOD_REPOS\Astarion_as_Dragonborn_Ruby_AkELkA_fde35f51-e558-9e2e-1ab0-1dfe7b3e593b\Editor\Mods\Astarion_as_Dragonborn_Ruby_AkELkA_fde35f51-e558-9e2e-1ab0-1dfe7b3e593b\.. 
+[LOG] Starting copy of E:\El\Games\Steam\steamapps\common\Baldurs Gate 3\Data\"Editor\Mods"\Astarion_as_Dragonborn_Ruby_AkELkA_fde35f51-e558-9e2e-1ab0-1dfe7b3e593b to "Editor\Mods"\Astarion_as_Dragonborn_Ruby_AkELkA_fde35f51-e558-9e2e-1ab0-1dfe7b3e593b 
+[DEBUG] Using source: E:\El\Games\Steam\steamapps\common\Baldurs Gate 3\Data\Editor\Mods\Astarion_as_Dragonborn_Ruby_AkELkA_fde35f51-e558-9e2e-1ab0-1dfe7b3e593b 
+[DEBUG] Using destination: Editor\Mods\Astarion_as_Dragonborn_Ruby_AkELkA_fde35f51-e558-9e2e-1ab0-1dfe7b3e593b 
+[LOG] Robocopy completed with code: 0 
+[DEBUG] Extracting stats from temp log 
+
+-------------------------------------------------------------------------------
+   ROBOCOPY     ::     Robust File Copy for Windows                              
+-------------------------------------------------------------------------------
+
+  Started : Saturday, January 17, 2026 3:27:37 PM
+   Source : E:\El\Games\Steam\steamapps\common\Baldurs Gate 3\Data\Editor\Mods\Astarion_as_Dragonborn_Ruby_AkELkA_fde35f51-e558-9e2e-1ab0-1dfe7b3e593b\
+     Dest : C:\GIT_BG3\MOD_REPOS\Astarion_as_Dragonborn_Ruby_AkELkA_fde35f51-e558-9e2e-1ab0-1dfe7b3e593b\Editor\Mods\Astarion_as_Dragonborn_Ruby_AkELkA_fde35f51-e558-9e2e-1ab0-1dfe7b3e593b\
+
+    Files : *.*
+	    
+  Options : *.* /V /S /E /DCOPY:D /COPY:DT /MT:4 /R:3 /W:1 
+
+------------------------------------------------------------------------------
+
+	    New File  		     142	E:\El\Games\Steam\steamapps\common\Baldurs Gate 3\Data\Editor\Mods\Astarion_as_Dragonborn_Ruby_AkELkA_fde35f51-e558-9e2e-1ab0-1dfe7b3e593b\Origins\Origins.tbl100%  
+	    New File  		    7015	E:\El\Games\Steam\steamapps\common\Baldurs Gate 3\Data\Editor\Mods\Astarion_as_Dragonborn_Ruby_AkELkA_fde35f51-e558-9e2e-1ab0-1dfe7b3e593b\Races\Races.tbl100%  
+
+------------------------------------------------------------------------------
+
+               Total    Copied   Skipped  Mismatch    FAILED    Extras
+    Dirs :         7         7         1         0         0         0
+   Files :         2         2         0         0         0         0
+   Bytes :     6.9 k     6.9 k         0         0         0         0
+   Times :   0:00:00   0:00:00                       0:00:00   0:00:00
+
+
+   Speed :             3578500 Bytes/sec.
+   Speed :             204.763 MegaBytes/min.
+   Ended : Saturday, January 17, 2026 3:27:37 PM
+
+ 
+[DEBUG] Counting source files 
+[DEBUG] Total files counted: 2 
+[DEBUG] Successfully copied files: 2 
+[LOG] Copy statistics for E:\El\Games\Steam\steamapps\common\Baldurs Gate 3\Data\"Editor\Mods"\Astarion_as_Dragonborn_Ruby_AkELkA_fde35f51-e558-9e2e-1ab0-1dfe7b3e593b: 
+      Total files: 2 
+      Copied successfully: 2 
+      Skipped: 0 
+      Mismatched: 0 
+      Failed: 0 
+ 
+[LOG] Checking for any failed files: 
+ 
+[DEBUG] Creating directory: C:\GIT_BG3\MOD_REPOS\Astarion_as_Dragonborn_Ruby_AkELkA_fde35f51-e558-9e2e-1ab0-1dfe7b3e593b\Mods\Astarion_as_Dragonborn_Ruby_AkELkA_fde35f51-e558-9e2e-1ab0-1dfe7b3e593b\.. 
+[LOG] Starting copy of E:\El\Games\Steam\steamapps\common\Baldurs Gate 3\Data\Mods\Astarion_as_Dragonborn_Ruby_AkELkA_fde35f51-e558-9e2e-1ab0-1dfe7b3e593b to Mods\Astarion_as_Dragonborn_Ruby_AkELkA_fde35f51-e558-9e2e-1ab0-1dfe7b3e593b 
+[DEBUG] Using source: E:\El\Games\Steam\steamapps\common\Baldurs Gate 3\Data\Mods\Astarion_as_Dragonborn_Ruby_AkELkA_fde35f51-e558-9e2e-1ab0-1dfe7b3e593b 
+[DEBUG] Using destination: Mods\Astarion_as_Dragonborn_Ruby_AkELkA_fde35f51-e558-9e2e-1ab0-1dfe7b3e593b 
+[LOG] Robocopy completed with code: 0 
+[DEBUG] Extracting stats from temp log 
+
+-------------------------------------------------------------------------------
+   ROBOCOPY     ::     Robust File Copy for Windows                              
+-------------------------------------------------------------------------------
+
+  Started : Saturday, January 17, 2026 3:27:39 PM
+   Source : E:\El\Games\Steam\steamapps\common\Baldurs Gate 3\Data\Mods\Astarion_as_Dragonborn_Ruby_AkELkA_fde35f51-e558-9e2e-1ab0-1dfe7b3e593b\
+     Dest : C:\GIT_BG3\MOD_REPOS\Astarion_as_Dragonborn_Ruby_AkELkA_fde35f51-e558-9e2e-1ab0-1dfe7b3e593b\Mods\Astarion_as_Dragonborn_Ruby_AkELkA_fde35f51-e558-9e2e-1ab0-1dfe7b3e593b\
+
+    Files : *.*
+	    
+  Options : *.* /V /S /E /DCOPY:D /COPY:DT /MT:4 /R:3 /W:1 
+
+------------------------------------------------------------------------------
+
+	    New File  		   21466	E:\El\Games\Steam\steamapps\common\Baldurs Gate 3\Data\Mods\Astarion_as_Dragonborn_Ruby_AkELkA_fde35f51-e558-9e2e-1ab0-1dfe7b3e593b\meta.lsx100%  
+	    New File  		   2.0 m	E:\El\Games\Steam\steamapps\common\Baldurs Gate 3\Data\Mods\Astarion_as_Dragonborn_Ruby_AkELkA_fde35f51-e558-9e2e-1ab0-1dfe7b3e593b\mod_publish_logo.png  0%  100%  
+	    New File  		    1141	E:\El\Games\Steam\steamapps\common\Baldurs Gate 3\Data\Mods\Astarion_as_Dragonborn_Ruby_AkELkA_fde35f51-e558-9e2e-1ab0-1dfe7b3e593b\GUI\metadata.lsf100%  
+	    New File  		     827	E:\El\Games\Steam\steamapps\common\Baldurs Gate 3\Data\Mods\Astarion_as_Dragonborn_Ruby_AkELkA_fde35f51-e558-9e2e-1ab0-1dfe7b3e593b\Localization\English\english.xml100%  
+
+------------------------------------------------------------------------------
+
+               Total    Copied   Skipped  Mismatch    FAILED    Extras
+    Dirs :         4         4         1         0         0         0
+   Files :         4         4         0         0         0         0
+   Bytes :    2.11 m    2.11 m         0         0         0         0
+   Times :   0:00:00   0:00:00                       0:00:00   0:00:00
+
+
+   Speed :           1110460500 Bytes/sec.
+   Speed :            63541.059 MegaBytes/min.
+   Ended : Saturday, January 17, 2026 3:27:39 PM
+
+ 
+[DEBUG] Counting source files 
+[DEBUG] Total files counted: 4 
+[DEBUG] Successfully copied files: 4 
+[LOG] Copy statistics for E:\El\Games\Steam\steamapps\common\Baldurs Gate 3\Data\Mods\Astarion_as_Dragonborn_Ruby_AkELkA_fde35f51-e558-9e2e-1ab0-1dfe7b3e593b: 
+      Total files: 4 
+      Copied successfully: 4 
+      Skipped: 0 
+      Mismatched: 0 
+      Failed: 0 
+ 
+[LOG] Checking for any failed files: 
+ 
+[DEBUG] Creating directory: C:\GIT_BG3\MOD_REPOS\Astarion_as_Dragonborn_Ruby_AkELkA_fde35f51-e558-9e2e-1ab0-1dfe7b3e593b\Public\Astarion_as_Dragonborn_Ruby_AkELkA_fde35f51-e558-9e2e-1ab0-1dfe7b3e593b\.. 
+[LOG] Starting copy of E:\El\Games\Steam\steamapps\common\Baldurs Gate 3\Data\Public\Astarion_as_Dragonborn_Ruby_AkELkA_fde35f51-e558-9e2e-1ab0-1dfe7b3e593b to Public\Astarion_as_Dragonborn_Ruby_AkELkA_fde35f51-e558-9e2e-1ab0-1dfe7b3e593b 
+[DEBUG] Using source: E:\El\Games\Steam\steamapps\common\Baldurs Gate 3\Data\Public\Astarion_as_Dragonborn_Ruby_AkELkA_fde35f51-e558-9e2e-1ab0-1dfe7b3e593b 
+[DEBUG] Using destination: Public\Astarion_as_Dragonborn_Ruby_AkELkA_fde35f51-e558-9e2e-1ab0-1dfe7b3e593b 
+[LOG] Robocopy completed with code: 0 
+[DEBUG] Extracting stats from temp log 
+
+-------------------------------------------------------------------------------
+   ROBOCOPY     ::     Robust File Copy for Windows                              
+-------------------------------------------------------------------------------
+
+  Started : Saturday, January 17, 2026 3:27:40 PM
+   Source : E:\El\Games\Steam\steamapps\common\Baldurs Gate 3\Data\Public\Astarion_as_Dragonborn_Ruby_AkELkA_fde35f51-e558-9e2e-1ab0-1dfe7b3e593b\
+     Dest : C:\GIT_BG3\MOD_REPOS\Astarion_as_Dragonborn_Ruby_AkELkA_fde35f51-e558-9e2e-1ab0-1dfe7b3e593b\Public\Astarion_as_Dragonborn_Ruby_AkELkA_fde35f51-e558-9e2e-1ab0-1dfe7b3e593b\
+
+    Files : *.*
+	    
+  Options : *.* /V /S /E /DCOPY:D /COPY:DT /MT:4 /R:3 /W:1 
+
+------------------------------------------------------------------------------
+
+	    New File  		     180	E:\El\Games\Steam\steamapps\common\Baldurs Gate 3\Data\Public\Astarion_as_Dragonborn_Ruby_AkELkA_fde35f51-e558-9e2e-1ab0-1dfe7b3e593b\Origins\Origins.lsx100%  
+	    New File  		   22562	E:\El\Games\Steam\steamapps\common\Baldurs Gate 3\Data\Public\Astarion_as_Dragonborn_Ruby_AkELkA_fde35f51-e558-9e2e-1ab0-1dfe7b3e593b\Races\Races.lsx100%  
+	    New File  		    1649	E:\El\Games\Steam\steamapps\common\Baldurs Gate 3\Data\Public\Astarion_as_Dragonborn_Ruby_AkELkA_fde35f51-e558-9e2e-1ab0-1dfe7b3e593b\RootTemplates\734c63a9-90ca-4312-b476-9a7ee896f20b.lsf100%  
+
+------------------------------------------------------------------------------
+
+               Total    Copied   Skipped  Mismatch    FAILED    Extras
+    Dirs :         6         6         1         0         0         0
+   Files :         3         3         0         0         0         0
+   Bytes :    23.8 k    23.8 k         0         0         0         0
+   Times :   0:00:00   0:00:00                       0:00:00   0:00:00
+
+
+   Speed :            24391000 Bytes/sec.
+   Speed :            1395.664 MegaBytes/min.
+   Ended : Saturday, January 17, 2026 3:27:40 PM
+
+ 
+[DEBUG] Counting source files 
+[DEBUG] Total files counted: 3 
+[DEBUG] Successfully copied files: 3 
+[LOG] Copy statistics for E:\El\Games\Steam\steamapps\common\Baldurs Gate 3\Data\Public\Astarion_as_Dragonborn_Ruby_AkELkA_fde35f51-e558-9e2e-1ab0-1dfe7b3e593b: 
+      Total files: 3 
+      Copied successfully: 3 
+      Skipped: 0 
+      Mismatched: 0 
+      Failed: 0 
+ 
+[LOG] Checking for any failed files: 
+ 
+SECTION 3: FALLBACK COPY ATTEMPTS 
+------------------------------------------------------------------------ 
+ 
+[LOG] Fallback copy attempt for E:\El\Games\Steam\steamapps\common\Baldurs Gate 3\Data\Projects\Astarion_as_Dragonborn_Ruby_AkELkA_fde35f51-e558-9e2e-1ab0-1dfe7b3e593b 
+[LOG] Xcopy completed with code: 0 
+[LOG] Xcopy fallback successful 
+[LOG] Files copied by xcopy: 2 
+[LOG] Fallback copy attempt for E:\El\Games\Steam\steamapps\common\Baldurs Gate 3\Data\Editor\Mods\Astarion_as_Dragonborn_Ruby_AkELkA_fde35f51-e558-9e2e-1ab0-1dfe7b3e593b 
+[LOG] Xcopy completed with code: 0 
+[LOG] Xcopy fallback successful 
+[LOG] Files copied by xcopy: 2 
+[LOG] Fallback copy attempt for E:\El\Games\Steam\steamapps\common\Baldurs Gate 3\Data\Mods\Astarion_as_Dragonborn_Ruby_AkELkA_fde35f51-e558-9e2e-1ab0-1dfe7b3e593b 
+[LOG] Xcopy completed with code: 0 
+[LOG] Xcopy fallback successful 
+[LOG] Files copied by xcopy: 4 
+[LOG] Fallback copy attempt for E:\El\Games\Steam\steamapps\common\Baldurs Gate 3\Data\Public\Astarion_as_Dragonborn_Ruby_AkELkA_fde35f51-e558-9e2e-1ab0-1dfe7b3e593b 
+[LOG] Xcopy completed with code: 0 
+[LOG] Xcopy fallback successful 
+[LOG] Files copied by xcopy: 3 
+SECTION 4: FINAL SUMMARY 
+------------------------------------------------------------------------ 
+ 
+[SUMMARY] Total mod folders found: 1 
+[SUMMARY] Total files found: 11 
+[SUMMARY] Total files successfully copied: 22 
+ 
+[SUMMARY] All files were copied successfully 
+ 
+====================================================== 
